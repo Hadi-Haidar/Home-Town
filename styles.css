@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    width: 100px;
+}
+
+
+h3{
+    margin-top: 0px;
+}
+
+.hero-section{
+background-image: url("images/tyre.webp");
+background-size: cover;
+height: 350px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin-bottom:0px;
+}
+#main-title{
+color: white;
+background-color: #1D3557;
+border-radius: 8px;
+padding:4px 6px ;
+margin-bottom: 10px;
+}
+#sub-title{
+color: white;
+background-color: #457B9D;
+border-radius: 8px;
+padding:4px 6px ;
+margin-top: 0px;
+width: 450px;
+}
+
+.activities-section{
+background-color: #F1FAEE;
+color: #1D3557;
+}
+.activities-container{
+display: flex;
+justify-content: space-around;
+}
+.activity{
+    width: 200px;
+}
+#sub-title-activities{
+margin-top: 0px;
+padding: 20px 0px 15px 0px;
+color: #1D3557;
+}
+.logo{
+border-radius: 50%;
+width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.guide-section{
+margin: 50px auto 40px;
+background-color: #A8DADC;
+width: 350px;
+height: 250px;
+
+display: flex;
+justify-content: space-around;
+
+padding: 15px 8px;
+
+border-bottom: 7px solid #1D3557;
+border-radius: 10px;
+}
+.guide-description{
+   margin-top: 30px;
+   margin-left: 10px;
+}
+#avatar{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+   
+
+
+    
+    
